@@ -4,7 +4,7 @@ import os
 
 LINE = (
     "Sorry for the late reply \u2014 I saw your message, wrote a brilliant "
-    "answer in my head, and then three days happened."
+    "answer in my head, and then, somehow, three days happened. Anyway, hello!"
 )
 
 
